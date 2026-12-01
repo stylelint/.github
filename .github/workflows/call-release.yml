@@ -118,7 +118,7 @@ jobs:
         run: npm run publish
 
       - name: Create GitHub release
-        uses: stylelint/changelog-to-github-release-action@fa1228a5ad2a0089273852a32261ca1b3efda395 # 0.6.0
+        uses: stylelint/changelog-to-github-release-action@103b4e34f3c759604821fcb75a165a2f8dd04540 # 0.6.2
         with:
           tag: ${{ steps.pkg.outputs.tag }}
           name: ${{ steps.pkg.outputs.release }}
